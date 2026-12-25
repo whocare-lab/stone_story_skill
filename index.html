@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把孩子的畫變成故事影片｜石頭哥工具箱</title><meta name="description" content="準備一到三張畫，讓孩子選劇情、取名字。跟著八個步驟，把故事寫成分鏡，再用圖生影片工具逐場製作。">
+<style>:root{--c:#6b2fa0}
+*{box-sizing:border-box;min-width:0}
+:root{--line:#dcdedb;--ink:#202522;--muted:#535d59;--wash:color-mix(in srgb,var(--c) 5%,white);--serif:Georgia,"Noto Serif TC","Songti TC","PMingLiU",serif;scroll-padding-top:24px}
+body{margin:0;color:var(--ink);font:16px/1.8 "PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--c);text-underline-offset:.28em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+:focus-visible{outline:3px solid #c67e0d;outline-offset:4px}
+.wrap{width:min(1120px,89%);margin:auto}
+.mast,.brand,.flex,.btn,.foot,.prompt-head,summary,.hero,.line,.quick{display:flex;align-items:center;gap:16px}
+.mast,.foot,.prompt-head,.line{justify-content:space-between}
+.mast{padding:15px 0;border-bottom:1px solid var(--line)}
+.mast a,.btn,.foot a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.mast a{color:var(--ink);font-weight:700}.mast a:hover,.foot a:hover{color:var(--c);text-decoration:underline}
+.brand{font-size:19px;letter-spacing:.06em;gap:10px}.brand svg{color:var(--c);width:38px}
+.meta,.eyebrow,.num,.figlabel{font:600 13px/1.4 Consolas,monospace;letter-spacing:.1em;color:var(--c)}
+.eyebrow{display:flex;align-items:center;gap:13px;margin-bottom:20px;font-size:14px}
+.eyebrow:before{content:"";width:30px;height:2px;background:currentColor}
+.hero{padding:clamp(34px,4.3vw,68px) 0;justify-content:space-between;gap:4%}
+.intro{flex:1}.art{width:44%;color:var(--c);position:relative;text-align:center}
+.art svg{display:block;width:100%}
+.figlabel{font-weight:400;letter-spacing:.14em;display:block;margin-top:10px}
+h1,h2,h3,p,pre,figure{margin:0}
+h1{line-height:1.24;font-size:clamp(38px,4.9vw,68px);letter-spacing:-.035em;text-wrap:balance}
+.academic h1,.academic h2{font-family:var(--serif);letter-spacing:.015em}
+h1 span{color:var(--c)}h2{font-size:clamp(24px,3vw,34px);line-height:1.36}h3{line-height:1.5;font-size:21px}
+.lead{font-size:clamp(17px,1.55vw,20px);line-height:1.85;color:var(--muted);margin:20px 0 26px;max-width:28em;text-wrap:pretty}
+.flex,.foot,.quick{flex-wrap:wrap;gap:10px 18px}
+.btn{font-weight:700;justify-content:center;gap:10px;line-height:1.45;color:white;background:var(--c);border:1px solid var(--c);min-height:48px;padding:11px 20px;border-radius:8px;transition:box-shadow .2s,transform .2s,background .2s}
+.academic .btn,.academic input{border-radius:3px}
+.btn:hover{box-shadow:0 6px 16px #0002;transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}.btn svg{width:19px;flex:none}
+.btn.alt{color:var(--c);background:#fff}.btn.alt:hover{background:var(--wash)}
+.btn.done{background:#184b39;color:white;border-color:#184b39}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--c);padding:28px 0;list-style:none;margin:0}
+.steps li{padding:0 26px;border-left:1px solid var(--line);display:flex;align-items:flex-start;gap:16px}
+.steps li:first-child{padding-left:0;border:0}.steps li:last-child{padding-right:0}
+.steps b{font:italic 34px/1.1 Georgia;color:var(--c)}
+.steps strong{display:block;margin-bottom:4px;color:var(--ink);font-size:19px}
+.steps div,.desc{color:var(--muted)}
+.block{margin:clamp(38px,5vw,72px) 0}
+.line{margin-bottom:22px;flex-wrap:wrap}
+.line .meta{margin-bottom:8px}
+.row{border-top:1px solid var(--line);padding:19px 0;display:grid;align-items:center;gap:12px;grid-template-columns:44px 1fr auto}
+.row:last-child,.fold:last-child{border-bottom:1px solid var(--line)}
+.row h3{margin-bottom:3px}.row .desc{max-width:39em}
+.row .num,.fold .num{font:italic 25px/1.3 Georgia}
+.example{padding:clamp(23px,4vw,46px);background:var(--wash);border-left:4px solid var(--c)}
+.example p{margin:12px 0;max-width:49em}
+.example .flex a,.quick a{min-height:44px;display:inline-flex;align-items:center}
+.fold{border-top:1px solid var(--line);scroll-margin-top:8px}
+summary{list-style:none;padding:22px 0;gap:22px;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:27px;color:var(--c);margin-left:auto;transition:transform .25s}
+[open]>summary::after{transform:rotate(45deg)}
+summary strong{font-size:20px}summary:hover strong,[open]>summary strong{color:var(--c)}
+summary .desc{display:block;margin-top:6px}
+.prompt{background:var(--wash);padding:20px 24px;margin:0 0 22px;border-radius:8px}
+.prompt-head{flex-wrap:wrap;gap:8px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.prompt a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px}
+.foot{padding:30px 0 52px;border-top:1px solid var(--line);color:var(--muted)}
+.foot .license{flex-basis:100%;font-size:14px}
+.search{background:var(--wash);border:1px solid var(--c);color:var(--ink);padding:14px 18px;width:100%;border-radius:8px}
+.quick{margin:14px 0 20px}
+.quick button,.quick a{min-height:44px;background:transparent;border:1px solid var(--line);padding:7px 14px;color:var(--c);text-decoration:none;border-radius:7px}
+.quick button:hover,.quick a:hover{border-color:var(--c)}
+dialog{width:min(580px,90%);border:0;padding:28px;border-radius:12px}
+dialog::backdrop{background:#101414aa}textarea{width:100%;height:36vh;margin:15px 0;font:inherit}
+video,img{max-width:100%;display:block}
+@media(max-width:900px){.steps li{padding:0 14px;gap:10px}.steps b{font-size:25px}.hero{gap:2%}.art{width:40%}}
+@media(max-width:740px){
+.wrap{width:89.5%}.mast{padding:8px 0}.mast a{font-size:15px}.mast .brand{font-size:17px}.brand svg{width:32px}
+.hero{display:block;padding:32px 0 20px}.eyebrow{margin-bottom:14px;font-size:13px}.art{width:min(95%,340px);margin:18px auto 0}.academic .art{width:min(69%,260px)}.figlabel{font-size:11px;margin-top:2px}
+.lead{margin:13px 0 19px;line-height:1.7}.flex,.quick{gap:9px}.btn{padding:10px 14px}
+.steps{display:block;padding:8px 0}.steps li{padding:14px 0;border:0;gap:16px}.steps strong{font-size:18px;margin:0}.steps b{min-width:32px}.steps li+li{border-top:1px solid var(--line)}
+.row{grid-template-columns:28px 1fr}.row .btn{grid-column:2;justify-self:start}
+summary{align-items:baseline;gap:12px;padding:17px 0}summary strong{font-size:18px}summary .num{font-size:21px}
+.prompt{padding:16px}.prompt-head strong{width:100%}.foot{gap:6px 14px}.foot .license{margin-top:10px}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+[open]>.prompt,.appear{animation:show .32s ease-out}
+@keyframes show{from{opacity:0;transform:translateY(7px)}}
+.moving{transition:transform .5s cubic-bezier(.22,1,.36,1);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.moving .float{animation:drift 4.5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateY(-10px)}}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.steps b,.num{flex:none;white-space:nowrap}.steps div{flex:1}.studio h1{font-family:"Microsoft JhengHei",system-ui,sans-serif}
+@media(max-width:740px){.row{grid-template-columns:34px 1fr}}
+.backtop:not([hidden]){display:grid;place-items:center;position:fixed;bottom:20px;right:12px;border-radius:50%;background:var(--c);color:white;width:44px;height:44px;font-size:22px;text-decoration:none;box-shadow:0 3px 12px #0002;z-index:3}
+@media(max-width:740px){.backtop:not([hidden]){bottom:8px;right:6px}}
+
+@media(prefers-reduced-motion:no-preference){
+ .trail{stroke-dasharray:650;animation:trace 1.65s cubic-bezier(.3,.65,.4,1) both}
+ .moving:hover .trail{animation:retrace 1.25s ease-out}
+ @keyframes trace{from{stroke-dashoffset:650}}
+ @keyframes retrace{from{stroke-dashoffset:650}}
+ .typing{animation:typing 1.9s ease-in-out 2}
+ .typing:nth-last-child(2){animation-delay:.18s}
+ .typing:last-child{animation-delay:.36s}
+ @keyframes typing{0%,60%,100%{opacity:1}30%{opacity:.27;transform:translateY(-6px)}}
+}
+.notice{padding:16px;background:var(--wash);margin-bottom:16px}</style></head>
+<body class="studio" id="top"><div class="wrap">
+<nav class="mast"><a class="brand" href="https://whocare-lab.github.io/animation-lab/toolbox/"><svg viewBox="0 0 48 42" fill="currentColor" aria-hidden="true"><path d="M4 32Q7 22 21 24T44 31Q49 42 21 40T4 32M5 19Q-1 9 16 9T33 18Q32 23 17 22T5 19M20 5Q22 -3 35 2T39 10Z"/></svg>石頭哥工具箱</a><a href="https://github.com/whocare-lab/stone_story_skill">GitHub ↗</a></nav>
+<main><header class="hero"><div class="intro"><div class="eyebrow">影片　/　親子共創　·　故事技能包</div><h1>把孩子的畫<br><span>變成故事影片</span></h1>
+<p class="lead">準備一到三張畫，讓孩子選劇情、取名字。跟著八個步驟，把故事寫成分鏡，再用圖生影片工具逐場製作。</p><div class="flex"><a class="btn" href="#guide" id="goFirst">開始第一步 ↓</a></div></div>
+<div class="art"><div class="moving"><svg viewBox="0 0 520 400" aria-hidden="true"><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.5" fill="currentColor"/></pattern><filter id="blur" x="-50%" width="200%" y="-150%" height="400%"><feGaussianBlur stdDeviation="14"/></filter></defs><circle cx="269" cy="197" r="174" fill="#f4ecfd"/><circle cx="269" cy="197" r="191" fill="none" stroke="currentColor" opacity=".35" stroke-dasharray="3 6"/><ellipse cx="249" cy="331" rx="150" ry="17" opacity=".18" filter="url(#blur)"/><g opacity=".33"><rect x="40" y="93" width="97" height="88" rx="0" fill="url(#dots)"/><rect x="405" y="236" width="75" height="90" rx="0" fill="url(#dots)"/></g><g transform="matrix(0.8419 0.0000 0.3002 0.8309 75.0490 86.8036)"><rect x="10" y="7" width="300" height="270" rx="20" fill="#3b194e"/><rect x="0" y="0" width="300" height="270" rx="20" fill="#6b2fa0"/><rect x="0" y="32" width="300" height="206" rx="0" fill="#deccf3"/><rect x="10" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="10" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="39" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="39" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="68" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="68" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="97" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="97" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="126" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="126" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="155" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="155" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="184" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="184" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="213" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="213" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="242" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="242" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="271" y="9" width="17" height="14" rx="2" fill="#fffdeb"/><rect x="271" y="247" width="17" height="14" rx="2" fill="#fffdeb"/><path d="M48 145L32 38 114 84Q145 76 178 84L250 35 238 146Q230 221 145 225Q52 216 48 145" fill="#fc7a32" stroke="none" stroke-width="1"/><path d="M47 136Q119 141 145 194Q173 140 239 136 Q230 222 145 225Q52 216 47 136" fill="#fffdeb" stroke="none" stroke-width="1"/><circle cx="103" cy="135" r="8" fill="#122d2a"/><circle cx="185" cy="135" r="8" fill="#122d2a"/><circle cx="145" cy="184" r="13" fill="#122d2a"/><path d="M132 202q13 14 27 0" fill="none" stroke="#122d2a" stroke-width="4"/></g><g class="float"><circle cx="363" cy="263" r="68" fill="#122d2a"/><circle cx="358" cy="256" r="68" fill="#ffb836"/><path d="M341 223L391 256 341 289Z" fill="#122d2a" stroke="none" stroke-width="1"/><path d="M394 60q0 45 45 45-45 0-45 45 0-45-45-45 45 0 45-45" fill="#6b2fa0" stroke="none" stroke-width="1"/></g></svg></div></div></header>
+<ol class="steps"><li><b>01</b><div><strong>拍下畫作</strong>在窗邊攤平畫紙，裁掉背景和個人資料。</div></li><li><b>02</b><div><strong>讓孩子當導演</strong>貼上每一步的提示詞，陪孩子選方向、想台詞。</div></li><li><b>03</b><div><strong>把分鏡接起來</strong>生成短片，檢查角色，再用剪輯軟體串接。</div></li></ol>
+<section id="guide" class="block"><div class="line"><div><div class="meta">從畫作到分鏡</div><h2>和孩子一起完成八個步驟</h2></div></div><p class="notice">只上傳畫作，先遮掉孩子的姓名、學校與班級。家長全程陪看，分享前先取得孩子同意。</p><details id="step1" class="fold" ><summary><span class="num">01</span><span><strong>上傳畫作，讓 AI 描述</strong><span class="desc">先確認外觀與場景，再往下發展。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>上傳畫作，讓 AI 描述</strong><button aria-live="polite" class="btn " data-copy="p1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p1">我上傳了 [1–3] 張圖片，是 [我孩子畫的畫／我收集的角色與場景]。
+請你用繁體中文（台灣用語），具體描述每張圖：
+1. 角色：外型、顏色、表情、服裝、身上的特別物件
+2. 場景：建築、地形、光線、氣氛
+3. 特別的道具或怪東西
+請為每個角色和地點先取一個暫定名字，列成清單。
+我確認之後，我們再往下走。</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/01_idea_positioning.md">查看原文 ↗</a></div></details>
+<details id="step2" class="fold" ><summary><span class="num">02</span><span><strong>點子定位</strong><span class="desc">判斷畫面適合放在開頭、中段或高潮。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>點子定位</strong><button aria-live="polite" class="btn " data-copy="p2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p2">根據剛才確認的圖片內容，請幫我做「點子定位」：
+1. 這個靈感屬於哪一種？
+   （高能畫面型／世界觀規則型／反差角色型／反轉結局型）
+2. 它比較像故事的哪個位置？（開頭／中段／高潮／結尾）
+   如果是高潮，請告訴我要怎麼從高潮往前倒推。
+3. 用 3～4 句白話解釋，不要講理論。</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/01_idea_positioning.md">查看原文 ↗</a></div></details>
+<details id="step3" class="fold" ><summary><span class="num">03</span><span><strong>五個「為什麼」，把衝突問出來</strong><span class="desc">把問題唸給孩子聽，記下自己的答案。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>五個「為什麼」，把衝突問出來</strong><button aria-live="polite" class="btn " data-copy="p3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p3">請針對這個點子，問我 5 個尖銳的「為什麼」或「如果……會怎樣」，
+目的是逼出衝突。例如：
+- 這個世界的規則為什麼存在？
+- 誰最不希望這件事發生？
+- 角色身上那個東西有什麼祕密？
+- 打破規則的代價是什麼？
+請一題一題問，我回答完再問下一題。
+（如果我說「你直接補」，就由你替我設想答案。）</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/01_idea_positioning.md">查看原文 ↗</a></div></details>
+<details id="step4" class="fold" ><summary><span class="num">04</span><span><strong>三個方向，讓孩子選</strong><span class="desc">由孩子挑選故事方向，幫角色取名字。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>三個方向，讓孩子選</strong><button aria-live="polite" class="btn " data-copy="p4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p4">請根據我們的討論，給我 3 個「風格差很多」的故事方向，
+例如：溫暖成長／懸疑反轉／冒險公路片。
+每個方向 150 字以內，要包含：
+主角 ＋ 遇到的麻煩 ＋ 一個出人意料的鉤子。
+不要用俗套，例如「原來是一場夢」「愛能戰勝一切」。
+給完之後先停下來，讓我（和孩子）選。</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/01_idea_positioning.md">查看原文 ↗</a></div></details>
+<details id="step5" class="fold" ><summary><span class="num">05</span><span><strong>六要素大綱</strong><span class="desc">整理人物、事件、危機、高潮與結尾。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>六要素大綱</strong><button aria-live="polite" class="btn " data-copy="p5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p5">我們選了方向「[貼上你選的方向]」。
+請用「故事六要素」寫一份完整大綱，用繁體中文（台灣用語）：
+
+1. 人物
+   - 主角：他想要什麼（慾望）？內在缺陷或傷口是什麼？真正需要的是什麼？
+   - 對手：同樣寫這三項。對手要有自己的道理，不是壞而已。
+2. 激勵事件
+   - 一件不可逆的事，讓主角回不去原本的日子。
+3. 進展糾葛（3 次升級）
+   - 每一次都用「因此……但是……」串起來，不可以用「然後」。
+   - 每一次的麻煩都要比前一次更大。
+4. 危機
+   - 一個真正的兩難。請明確寫出選 A 要付出什麼、選 B 要付出什麼。
+5. 高潮
+   - 主角必須靠自己行動，不能有天降救星。
+   - 要有反轉，並呼應前面埋下的伏筆。
+6. 結尾
+   - 克制，不要大團圓喊口號。用一個小細節呼應開場。
+
+寫完先停下來，等我確認或修改，再進入分鏡。</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/02_six_elements_outline.md">查看原文 ↗</a></div></details>
+<details id="step6" class="fold" ><summary><span class="num">06</span><span><strong>（選用）劇本醫生</strong><span class="desc">找出容易讓觀眾出戲的地方。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>（選用）劇本醫生</strong><button aria-live="polite" class="btn " data-copy="p6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p6">現在你是一位很毒舌、但真心想把故事救起來的劇本醫生。
+請針對下面這份大綱，從這 6 點狠狠挑毛病，每一點都要給「怎麼改」：
+
+1. 激勵事件夠不夠強？主角是不是還能輕鬆回到原本的日子？
+2. 對手夠不夠聰明？他的行動有沒有道理，還是只是為了擋路？
+3. 三次糾葛有沒有越來越大？有沒有哪一次只是原地踏步？
+4. 危機是不是真的死局？還是其實有第三條輕鬆的路？
+5. 有沒有俗套？（原來是夢、愛戰勝一切、突然出現的救星……）
+6. 有沒有浪費情緒點？該讓觀眾心揪一下的地方，是不是被一句話帶過？
+
+最後請給我一份修訂版大綱。
+
+【大綱】
+（貼上你的六要素大綱）</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/03_script_doctor.md">查看原文 ↗</a></div></details>
+<details id="step7" class="fold" ><summary><span class="num">07</span><span><strong>分鏡與對白</strong><span class="desc">拆成約 12 場，每場約 8 秒。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>分鏡與對白</strong><button aria-live="polite" class="btn " data-copy="p7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p7">請把確認好的大綱拆成 12 場分鏡，每場約 8 秒，畫面比例 16:9，
+風格是 [例如：孩子的蠟筆畫活起來／黏土手作定格動畫]。
+
+每一場請寫：
+- 場次與標題
+- 畫面：看到什麼
+- 鏡位／運鏡：空拍、特寫、緩慢推進……
+- 出場角色
+- 台詞：1～2 句繁體中文對白
+
+規則：
+1. 角色之間要有「對話互動」：要有一個相信主角的小跟班、
+   一次與對手的正面交鋒，會說話的物件也很好用。
+2. 情緒用動作表現，不要貼標籤。
+   不要寫「他很難過」，要寫「他把木牌握得指節發白」。
+3. 台詞要短、像真人說話，話裡帶一點沒說出口的意思。
+   不要用陳腔濫調，也不要用說教的句子。
+4. 旁白只留在第一場和最後一場，越少越好。
+5. 最後一場要用一個小細節呼應第一場。
+
+【大綱】
+（貼上確認好的大綱）
+【角色清單】
+（貼上角色名字與外型）</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/04_storyboard_dialogue.md">查看原文 ↗</a></div></details>
+<details id="step8" class="fold" ><summary><span class="num">08</span><span><strong>生成影片，再接起來</strong><span class="desc">同一個角色沿用同一張參考圖，逐段檢查再剪接。</span></span></summary><div class="prompt"><div class="prompt-head"><strong>生成影片，再接起來</strong><button aria-live="polite" class="btn " data-copy="p8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="p8">請把下面每一場分鏡，各寫成一則英文的影片生成提示詞，格式如下範本。
+規則：
+1. 每則都要寫明使用哪一張參考圖（Image 1 / Image 2 / Image 3），
+   同一個角色每一場都用同一張。
+2. 寫清楚風格、鏡位、光線、氣氛。
+3. 角色的台詞用中文，放在「」裡，並註明是誰說的。
+4. 每一則 8 秒、16:9。
+請依場次編號輸出，方便我逐一貼進影片工具。
+
+【分鏡】
+（貼上 12 場分鏡）
+【參考圖對應】
+Image 1 = （角色名，例如：小狐狸拾光）
+Image 2 = （地點，例如：蛋形城鎮）
+Image 3 = （交通工具，例如：火車屋）</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/05_video_prompt_template.md">查看原文 ↗</a></div><div class="prompt"><div class="prompt-head"><strong>單場英文範本</strong><button aria-live="polite" class="btn " data-copy="eng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製提示詞</button></div><pre id="eng">[Scene NN — title]
+Reference images: use Image 1 for [character A] (keep face, colors and clothing identical),
+Image 2 for [location], Image 3 for [object/vehicle].
+Style: [handmade clay miniature stop-motion | children&#x27;s crayon drawing come to life,
+keep visible crayon strokes and paper texture].
+Shot: [camera: slow aerial push-in | medium shot | close-up on ...], 16:9, 8 seconds.
+Action: [what happens, told through movement and gesture, not labels].
+Lighting &amp; mood: [golden sunset glow | moonlit night | warm and hopeful].
+Dialogue (spoken in Mandarin Chinese, natural, short):
+[Character A]: 「中文台詞」
+[Character B]: 「中文台詞」
+Keep characters consistent with the reference images. No text overlays, no subtitles.</pre><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/prompts/05_video_prompt_template.md">查看原文 ↗</a></div></details>
+</section><section class="block example"><h2>《拾光》從三張圖開始</h2><p>穿藍外套的小狐狸、蛋形城鎮和火車屋。從三個方向中選出「守蛋人」，再發展成 12 場、約 100 秒的奇幻故事。</p><div class="flex"><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/examples/shiguang/README.md">讀完整分鏡 ↗</a><a href="https://github.com/whocare-lab/stone_story_skill/blob/main/README.md">拍攝與剪接說明 ↗</a></div></section></main>
+<a class="backtop" href="#top" aria-label="回頂端" hidden>↑</a>
+<footer class="foot"><a href="https://whocare-lab.github.io/animation-lab/toolbox/">← 回工具箱</a><a href="https://vocus.cc/user/@iiStone">作者　石頭哥 ↗</a><a href="#top">回頂端 ↑</a><div class="license">石頭哥（Stone Peng） · <a href="https://github.com/whocare-lab/stone_story_skill">原專案</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 網頁重編，提示詞沿用原文。</div></footer>
+</div><dialog aria-label="手動複製"><strong>請選取下方文字，手動複製</strong><textarea readonly aria-label="複製內容"></textarea><form method="dialog"><button class="btn">關閉</button></form></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+document.addEventListener('click',async e=>{
+ const btn=e.target.closest('[data-copy]');
+ if(!btn) return;
+ const value=btn.dataset.copy==='csv'?Array.from($('#dataTable').rows,r=>Array.from(r.cells,c=>c.textContent.trim()).join(',')).join('\n'):document.getElementById(btn.dataset.copy).textContent;
+ try {await navigator.clipboard.writeText(value)}
+ catch {
+   const tmp=document.createElement('textarea');
+   tmp.style.cssText='position:fixed;top:0;left:0;opacity:0';tmp.value=value;document.body.append(tmp);tmp.select();
+   let ok=false;try{ok=document.execCommand('copy')}catch{}tmp.remove();btn.focus({preventScroll:true});
+   if(!ok){$('dialog textarea').value=value;$('dialog').showModal();$('dialog textarea').select();return}
+ }
+ btn.dataset.original??=btn.innerHTML;
+ btn.textContent='已複製';btn.classList.add('done');
+ clearTimeout(btn.timer);btn.timer=setTimeout(()=>{btn.innerHTML=btn.dataset.original;btn.classList.remove('done')},2000);
+});
+document.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{
+ let t=document.querySelector(a.hash);
+ t.open=true;
+ if(location.hash===a.hash)t.scrollIntoView();
+});
+function reveal(){
+ if(!location.hash)return;
+ let el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+ if(el?.matches('details')){el.open=true;el.scrollIntoView()}
+}
+window.addEventListener('hashchange',reveal);reveal();
+const art=$('.moving');
+if(art){
+ art.addEventListener('pointermove',e=>{
+  if(reduced.matches||e.pointerType!=='mouse')return;
+  const r=art.getBoundingClientRect();
+  art.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*22+'deg');
+  art.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*16+'deg')
+ });
+ art.onpointerleave=()=>{art.style.removeProperty('--rx');art.style.removeProperty('--ry')};
+}
+const topLink=$('.backtop');
+function showTop(){topLink.hidden=window.scrollY<innerHeight}
+showTop();window.addEventListener('scroll',showTop,{passive:true});
+
+$ ('#goFirst').onclick=()=>$('#step1').open=true;
+</script></body></html>
